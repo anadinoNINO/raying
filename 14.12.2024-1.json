@@ -1,0 +1,25 @@
+{
+    "name": "Angie Wood",
+    "age": 82,
+    "address": {
+        "street": "Wallace Brook",
+        "city": "East Michael",
+        "state": "Oklahoma",
+        "zip": "66201"
+    },
+    "contact": {
+        "phone": "713.308.0046",
+        "servicePhone": "800948427"
+    },
+    "birthday": "1943-22-08",
+    "ip": "160.47.255.137",
+    "foo": "bar",
+    "profile": {
+        "about": "List particularly her population difference. Sister national example family stop region. She open prove oil prove any same.",
+        "bio": "Commercial major child skin public question. Authority plan song series view. Open I score wrong center first."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
