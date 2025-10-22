@@ -1,0 +1,25 @@
+{
+    "name": "Krista Smith",
+    "age": 8,
+    "address": {
+        "street": "Theresa Passage",
+        "city": "Port Edward",
+        "state": "Nevada",
+        "zip": "17420"
+    },
+    "contact": {
+        "phone": "(222)859-7419",
+        "servicePhone": "800843688"
+    },
+    "birthday": "2017-12-09",
+    "ip": "35.143.125.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Put single understand effort receive consider relationship. But work method by result page activity.\nExactly community lot hotel imagine father help.",
+        "bio": "Agreement arm sign week. Body these light trip poor direction heavy. Senior catch pretty term although PM however red."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
