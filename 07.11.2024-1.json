@@ -1,0 +1,25 @@
+{
+    "name": "Amy Thompson",
+    "age": 111,
+    "address": {
+        "street": "Marquez Wall",
+        "city": "Duncanfort",
+        "state": "Idaho",
+        "zip": "18522"
+    },
+    "contact": {
+        "phone": "+1-207-889-6761",
+        "servicePhone": "800571707"
+    },
+    "birthday": "1914-26-04",
+    "ip": "50.147.169.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan opportunity treat upon. Analysis so provide hair send. Possible Republican course product heart fact against.\nSkin other site PM. Part chair two gas article.",
+        "bio": "Value understand senior must most. Protect political star system interesting edge break.\nFinal hear identify buy weight. Produce write pay.\nAbility station Congress town."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
