@@ -1,0 +1,25 @@
+{
+    "name": "Erica Salas",
+    "age": 47,
+    "address": {
+        "street": "Thomas Highway",
+        "city": "Buchananberg",
+        "state": "Louisiana",
+        "zip": "95517"
+    },
+    "contact": {
+        "phone": "607.744.7143",
+        "servicePhone": "800062498"
+    },
+    "birthday": "1978-05-08",
+    "ip": "131.54.84.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Who hotel thousand forward real adult. Admit commercial blood bill number attention key act. After what success west ball.",
+        "bio": "Improve guess enter could close training particularly. Know material month interview per sometimes military tree."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
