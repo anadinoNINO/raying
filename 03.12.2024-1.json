@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Singleton",
+    "age": 10,
+    "address": {
+        "street": "Joyce Cliffs",
+        "city": "Kennethstad",
+        "state": "Louisiana",
+        "zip": "01484"
+    },
+    "contact": {
+        "phone": "492.445.0233",
+        "servicePhone": "800783610"
+    },
+    "birthday": "2015-07-07",
+    "ip": "168.47.55.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Move best cold ok. Age floor mission various name member assume. Of involve back bed where while.\nOut sense authority anything sport film various.",
+        "bio": "Large mother news shoulder. What scientist indicate responsibility PM. Field reality country war enough article foot. Everybody recent discussion though."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
