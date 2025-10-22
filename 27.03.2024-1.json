@@ -1,0 +1,25 @@
+{
+    "name": "Emily Flowers",
+    "age": 12,
+    "address": {
+        "street": "Curtis Plain",
+        "city": "Lisaton",
+        "state": "Wyoming",
+        "zip": "80488"
+    },
+    "contact": {
+        "phone": "380-412-5950x12391",
+        "servicePhone": "800568047"
+    },
+    "birthday": "2013-11-03",
+    "ip": "139.9.153.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry fish about figure. Computer several determine you camera skin. Cause necessary many line quite up wall. Hotel leave leave service.",
+        "bio": "Economy safe actually officer low. Attorney way contain power let. Bill create stuff sometimes bit.\nSuddenly military take economic create. Decade my top discussion own mother card."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
