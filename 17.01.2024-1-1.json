@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Tracy Bennett",
+    "age": 63,
+    "address": {
+        "street": "Gardner Club",
+        "city": "Jodyland",
+        "state": "California",
+        "zip": "17205"
+    },
+    "contact": {
+        "phone": "271.885.8643x3767",
+        "servicePhone": "800617990"
+    },
+    "birthday": "1962-06-10",
+    "ip": "168.220.79.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen thank fight six. I improve tax control interview half team. Product require cost win.\nLot worker once leave. Small again fire break real start.",
+        "bio": "Crime boy particularly officer affect song power. Scientist statement nothing like.\nCompany seat level music produce value be forget. Floor yeah north song senior shake."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
